@@ -84,10 +84,10 @@ Linux：Shell clash（命令行）、Mihomo-Party、clash-verge-rev和FLClash的
 
 这些网站能帮助你解决临时验证、下载视频、寻找经典游戏等需求，让你的海外体验更加丰富便捷：
 
-- **[爱壹帆](https://www.iyf.tv/)**  
+- **[酷播](https://www.kubb.tv)**  
   海量高清视频平台，涵盖电视剧、电影、动漫、综艺、纪录片及新闻，实时更新，让海外观影变得轻松有趣！
   
-  👉 [网站地址](https://www.iyf.tv/)
+  👉 [网站地址](https://www.kubb.tv)
 
 - **[临时邮箱收验证码](https://temp-mail.org)**  
   临时邮箱接收验证码，保护隐私！
