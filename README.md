@@ -57,6 +57,14 @@ Linux：Shell clash（命令行）、Mihomo-Party、clash-verge-rev和FLClash的
 - **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
 - [👉 官网地址](https://liltpupu.top/#/register?code=IoX959wk)
 
+### 3）[FlyintPro](https://go.flyintpro01.com/#/register?code=rOKCrZ8D)
+- **核心优势**：老牌高质量SS协议全专线IEPL大机场，服务器0日志记录，性价比高。
+- **节点地区**：香港，台湾，日本，新加坡，美国，韩国，法国，意大利，哈萨克斯坦，巴西，印度尼西亚，德国，英国，加拿大，土耳其，俄罗斯，澳大利亚，瑞士，马来西亚，菲律宾，泰国，越南，乌克兰，印度等。
+- **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
+- **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
+- **新用户福利**：现在注册除了免费试用，还有共享美区 APPID 可下载 shadowrocket 小火箭。
+- [👉 官网地址](https://go.flyintpro01.com/#/register?code=rOKCrZ8D)
+
 ### 4）[Taffy塔菲云](https://vq.wanwan.biz.id/?code=qAqpoyoD)
 - **核心优势**：全节点低延时，三网大陆优化线路大机场。4k8k高峰期秒开，直播随便看。无日志，无审计，安全无忧！
 - **节点地区**：香港，日本，台湾，美国，新加坡，秘鲁，巴西，英国，西班牙，荷兰，德国，尼日利亚，意大利，芬兰，希腊，罗马尼亚，摩尔多瓦，乌克兰，土耳其，印度，越南，马来西亚，韩国，文莱，帕劳，澳大利亚，关岛，斐济。
